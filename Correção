@@ -1,0 +1,73 @@
+
+1) Avaliação segundo a Metodologia
+| Etapa da Metodologia                  | O que foi exigido                                       | Avaliação Técnica          | Nota (0–20) | Observações                                 | Recomendações                                     |
+| ------------------------------------- | ------------------------------------------------------- | -------------------------- | ----------- | ------------------------------------------- | ------------------------------------------------- |
+|  1. Análise de Requisitos           | Identificar entidades, atributos, relações e restrições | Completa e coerente        |  18       | Entidades e regras de negócio bem definidas | Poderia incluir casos de uso ou regras adicionais |
+|  2. Design Conceptual (MER)         | Criar modelo MER com cardinalidades                     | Implementado e descrito    |  17       | O MER foi desenvolvido e explicado          | Melhorar qualidade visual e detalhamento          |
+|  3. Design Lógico (Normalização)    | Aplicar normalização até 3FN e justificar               | Correto e justificado      |  18       | Explicação clara das três formas normais    | Poderia incluir dependências funcionais formais   |
+|  4. Implementação da Base de Dados  | Criar tabelas e restrições                              | Implementação correta      |  18       | Integridade referencial adequada            | Melhorar padronização de nomes                    |
+|  5. Povoamento da Base de Dados     | Inserir dados realistas                                 | Requisitos cumpridos       |  19       | Quantidade adequada de dados                | Usar dados mais realistas institucionalmente      |
+|  6. Consultas e Relatórios          | Desenvolver consultas SQL                               | Implementadas corretamente |  18       | Consultas funcionais e coerentes            | Poderia incluir consultas adicionais              |
+|  7. Documentação e Relatório Final  | Elaborar relatório técnico completo                     | Completo e estruturado     |  18       | Documento bem organizado                    | Melhorar linguagem académica em alguns trechos    |
+
+
+  2) Avaliação segundo os Critérios de Avaliação
+| Critério de Avaliação            | Nível de Atendimento | Nota (0–20) | Observações                    | Recomendações                                  |
+| -------------------------------- | -------------------- | ----------- | ------------------------------ | ---------------------------------------------- |
+|  Completude e Correção         | Alto                 |  18       | Sistema completo e funcional   | Adicionar mais validações de negócio           |
+|  Normalização                  | Alto                 |  18       | 1FN, 2FN e 3FN explicadas      | Demonstrar dependências funcionais formalmente |
+|  Integridade                   | Alto                 |  19       | Uso adequado de PK, FK e CHECK | Adicionar UNIQUE adicionais quando necessário  |
+|  Qualidade do Código SQL       | Boa                  |  16       | Código funcional               | Melhorar comentários e padronização            |
+|  Funcionalidade das Consultas  | Alta                 |  18       | Consultas corretas e úteis     | Incluir consultas analíticas adicionais        |
+|  Qualidade do Relatório        | Alta                 |  18       | Estrutura clara e completa     | Melhorar revisão linguística                   |
+
+
+3) Avaliação do Objetivo do Trabalho
+| Objetivo                             | Grau de Cumprimento | Nota (0–20) | Observações           |
+| ------------------------------------ | ------------------- | ----------- | --------------------- |
+| Projetar base de dados relacional    | Cumprido            |  18       | Modelo adequado       |
+| Implementar base de dados robusta    | Cumprido            |  18       | Estrutura consistente |
+| Popular base de dados                | Cumprido            |  19       | Dados suficientes     |
+| Refletir bom design de base de dados | Cumprido            |  18       | Estrutura normalizada |
+
+ 
+Nota Final calculada
+| Componente    | Nota |
+| ------------- | ---- |
+| Modelagem     | 17   |
+| Normalização  | 18   |
+| Implementação | 18   |
+| Dados         | 19   |
+| Consultas     | 18   |
+| Relatório     | 18   |
+
+
+Nota Final Global
+18 / 20 ou 90%
+
+
+
+Pontos Fortes Identificados
+Estrutura correta de base de dados
+Normalização bem explicada
+Consultas SQL completas
+Relatório técnico organizado
+Integridade referencial implementada
+Reflexão técnica incluída
+
+Exemplo claro de normalização explicado:
+
+demonstraram que a especialidade do orador foi mantida apenas na tabela Oradores para evitar dependência transitiva, garantindo a 3FN
+
+Isso é tecnicamente correto.
+
+Pontos a Melhorar (recomendações reais de professor)
+Melhorar linguagem académica
+Padronizar nomes das colunas
+Adicionar mais comentários no SQL
+Incluir dependências funcionais formais
+Usar dados mais institucionais
+Adicionar diagrama com melhor qualidade gráfica 
+Incluir dependências funcionais formais
+Usar dados mais institucionais
+Adicionar diagrama com melhor qualidade gráfica 
